@@ -158,7 +158,7 @@ class ServerProtocolHandler
             );
         } catch (Exception | Throwable $e) {
             $this->logError(
-                'An unexpected exception was caught while handling the client. Terminating their connection.',
+                "An unexpected exception was caught while handling the client. Terminating their connection.\n{exception}",
                 array_merge(
                     $this->defaultContext,
                     ['exception' => $e]
